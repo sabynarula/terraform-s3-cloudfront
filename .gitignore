@@ -1,5 +1,13 @@
-# Terraform-specific files to ignore
-.terraform/
+
+
+
+# Terraform state
 *.tfstate
 *.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Terraform directories
+.terraform/
 .terraform.lock.hcl
