@@ -1,7 +1,7 @@
 
 module "portfolio_site" {
   source      = "./modules/cd"
-  bucket_name = "portfolio-demo-saby1"   # must be globally unique
+  bucket_name = "portfolio-demo-saby1git status"   # must be globally unique
   aws_region  = "us-east-1"
 }
 
