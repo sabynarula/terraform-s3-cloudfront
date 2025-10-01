@@ -11,3 +11,7 @@ crash.log
 # Terraform directories
 .terraform/
 .terraform.lock.hcl
+
+
+# ignore zip files
+*.zip
